@@ -11,4 +11,4 @@ Imagine a card game based on your system and Flatpak updates. HERE IT IS. GACHA 
 
 
 
-# <span style="color: red;">IT'S A BETA VERSION (NOT STABLE)</span>
+IT'S A BETA VERSION (NOT STABLE)
